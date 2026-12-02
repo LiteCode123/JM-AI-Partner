@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+# Local credentials and platform bindings
+.env
+.env.*
+!.env.example
+.qoder-sites/
+.qoder-sites.json
+*.qoder.site
+# Local and historical process files
+**/backup/
+**/backups/
+*.log
+.DS_Store
+Thumbs.db
+dev/real-reviews*
+dev/.real-reviews-cache.json
+dev/*.png
+dev/*.xlsx
+# Keep the review-only archive out of a future repository
+02_本地归档_不上传/
